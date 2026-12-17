@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="kz-ntx-logo.png" alt="kz-ntx" width="150" />
+<img src="kz-ntx-logo-horizontal-fondo-oscuro.png" alt="kz-ntx" width="380" />
 
 # `whoami`
 
