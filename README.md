@@ -6,14 +6,13 @@
 
 <div align="center">
 
-<img src="kz-ntx-logo-horizontal-fondo-oscuro.png" alt="kz-ntx" width="380" />
+<img src="kz-ntx-banner.png" alt="KZ-NTX · Bug Hunter" width="100%" />
 
 # `whoami`
 
 **Developer & security researcher.** Full-stack por oficio, bug hunter por gusto.
 
 [![YesWeHack](https://img.shields.io/badge/YesWeHack-kz--ntx-ff4458?style=for-the-badge&logo=yeswehack&logoColor=white)](https://yeswehack.com/hunters/kz-ntx)
-![Location](https://img.shields.io/badge/Cáceres-ES-3fe0a6?style=for-the-badge)
 
 </div>
 
