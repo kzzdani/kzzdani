@@ -12,7 +12,8 @@
 
 **Developer & security researcher.** Full-stack por oficio, bug hunter por gusto.
 
-[![YesWeHack](https://img.shields.io/badge/YesWeHack-kz--ntx-ff4458?style=for-the-badge&logo=yeswehack&logoColor=white)](https://yeswehack.com/hunters/kz-ntx)
+![Security Researcher](https://img.shields.io/badge/security-researcher-ff4458?style=for-the-badge)
+![Bug Hunter](https://img.shields.io/badge/bug-hunter-6fd3ff?style=for-the-badge)
 
 </div>
 
@@ -27,7 +28,7 @@ Construyo productos de verdad y los rompo mejor. De día, developer full-stack
 security**: control de acceso, flujos de autenticación y recon, con método y
 evidencia reproducible en cada hallazgo.
 
-- 🎯 **Bug hunter** en YesWeHack como [`kz-ntx`](https://yeswehack.com/hunters/kz-ntx)
+- 🎯 **Bug hunter** en programas de divulgación responsable, bajo el alias `kz-ntx`
 - 🛠️ Monto mis propias herramientas de auditoría y automatización
 - 🔍 Enfoque: **IDOR / BOLA**, auth & sesiones, lógica de negocio, recon
 - 📜 Cada reporte: petición/respuesta cruda, impacto claro, pasos que cualquiera reproduce
